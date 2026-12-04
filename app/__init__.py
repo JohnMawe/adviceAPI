@@ -1,10 +1,10 @@
 from flask import Flask
+from flask_migrate import Migrate
 from config import Config
 from app.database import db
 from app.advice_routes import advice_bp
 from app.author_routes import author_bp
 from app.webui_routes import webui_bp
-from flask_migrate import Migrate
 
 migrate = Migrate()
 

@@ -21,4 +21,13 @@ class Author(db.Model):
     advices = db.relationship("Advice", back_populates="author")
 
     def __str__(self):
-        return f"Author {self.first_name} {self.second_name}"
+        return f"Author {author_id} {self.first_name} {self.second_name}"
+
+class Mood(db.Model):
+    __tablename__ = "mood"
+    mood_id = db.Column(db.Integer, primary_key=True)
+    mood = db.Column(db.Text, nullable=False)
+    slug = db.Column(db.Text)
+
+    def __str__(self):
+        return f"Mood {self.mood_id} {self.mood}"
