@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="974a03f3-2f01-4db1-a3a4-225c9bff3cbb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Pipfile" beforeDir="false" afterPath="$PROJECT_DIR$/Pipfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pipfile.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Pipfile.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="a1306590-f8ff-4abd-94aa-a1a2bcdf0a27" value="" />
+    </colors>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="features/UI" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="JsbtTreeLayoutManager">
+    <layout place="tools.popupGrunt">
+      <scroll-view-position x="0" y="0" />
+    </layout>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.468265131365898" />
+      <entry key="MS500" value="3.2656510517121387" />
+      <entry key="S2" value="6.322978731771578" />
+      <entry key="S5" value="8.615139717871514" />
+      <entry key="S10" value="10.516186963853212" />
+      <entry key="S30" value="14.675751881500478" />
+      <entry key="S60" value="17.37725189691016" />
+      <entry key="M2" value="23.78914163734848" />
+      <entry key="M5" value="64.81166111313256" />
+      <entry key="M10" value="129.09807129118596" />
+      <entry key="M15" value="169.05974891355064" />
+      <entry key="M30" value="225.28915471858278" />
+      <entry key="H1" value="262.32724217958474" />
+      <entry key="H2" value="299.0733256684373" />
+      <entry key="H4" value="394.892868752284" />
+      <entry key="D1" value="1165.6680085694804" />
+      <entry key="W1" value="2928.2766607042977" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.043310833393894E-142" />
+      <entry key="S5" value="3.649000651691056E-57" />
+      <entry key="S10" value="6.040695863634604E-29" />
+      <entry key="S30" value="3.923959974200749E-10" />
+      <entry key="S60" value="1.997066038067012E-5" />
+      <entry key="M2" value="0.004879342050223865" />
+      <entry key="M5" value="0.17327574518477254" />
+      <entry key="M10" value="0.6696096083903718" />
+      <entry key="M15" value="1.0839024015338228" />
+      <entry key="M30" value="1.7862849132383225" />
+      <entry key="H1" value="2.3157985232861393" />
+      <entry key="H2" value="3.169702034487105" />
+      <entry key="H4" value="7.821244769940082" />
+      <entry key="D1" value="41.62819620893395" />
+      <entry key="W1" value="80.07179718584341" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3407126558811808" />
+      <entry key="MS500" value="3.1946981415473186" />
+      <entry key="S2" value="6.28621710106282" />
+      <entry key="S5" value="8.595405752960806" />
+      <entry key="S10" value="10.50457718959989" />
+      <entry key="S30" value="14.670816028753617" />
+      <entry key="S60" value="17.37445281267975" />
+      <entry key="M2" value="23.79205738070909" />
+      <entry key="M5" value="64.9812321777979" />
+      <entry key="M10" value="129.76195379898203" />
+      <entry key="M15" value="170.13775862896085" />
+      <entry key="M30" value="227.07078356140696" />
+      <entry key="H1" value="264.6400505832908" />
+      <entry key="H2" value="302.24078082425444" />
+      <entry key="H4" value="402.711039013971" />
+      <entry key="D1" value="1207.2932912967171" />
+      <entry key="W1" value="3008.3475889694428" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KQJa6Srv0IEXayUQXnYbCxZhhL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "features/phase-2",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/lubiya/Downloads/myprojects/adviceAPI",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.editor",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="PyDebuggerOptionsProvider">
+    <option name="myDebuggerBackend" value="DEBUGPY" />
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="974a03f3-2f01-4db1-a3a4-225c9bff3cbb" name="Changes" comment="" />
+      <created>1791483918590</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791483918590</updated>
+      <workItem from="1791483919906" duration="1762000" />
+      <workItem from="1791485712233" duration="24918000" />
+      <workItem from="1793533492020" duration="1354000" />
+      <workItem from="1793855750311" duration="2190000" />
+      <workItem from="1794226801315" duration="6877000" />
+      <workItem from="1794286516882" duration="826000" />
+      <workItem from="1794288280375" duration="2969000" />
+      <workItem from="1794561736990" duration="33353000" />
+      <workItem from="1794893422189" duration="11251000" />
+      <workItem from="1795538279225" duration="1369000" />
+      <workItem from="1796371276985" duration="3516000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.py" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="features/phase-2" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
