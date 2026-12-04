@@ -4,6 +4,9 @@ from app.database import db
 from app.advice_routes import advice_bp
 from app.author_routes import author_bp
 from app.webui_routes import webui_bp
+from flask_migrate import Migrate
+
+migrate = Migrate()
 
 def create_app(config_class=Config):
     app = Flask(
@@ -13,6 +16,8 @@ def create_app(config_class=Config):
     )
     app.config.from_object(config_class)
     db.init_app(app)
+    migrate.init_app(app, db)
+
     app.register_blueprint(advice_bp)
     app.register_blueprint(author_bp)
     app.register_blueprint(webui_bp)
