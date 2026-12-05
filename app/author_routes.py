@@ -31,29 +31,8 @@ def pagination_builder(data_obj):
     }
 
 def validate_author_payload():
-    # Check what data am I receiving, is it json? If not error
-        if not request.is_json:
-            return None, (
-                jsonify(
-                    response_builder(
-                        "Request body must be JSON",
-                        state="Failed"
-                    )
-                ), 400
-            )
 
         payload = request.get_json(silent=True)
-
-        # Okay get the data, now conform if it is dict
-        if not isinstance(payload, dict):
-                return None, (
-                    jsonify(
-                        response_builder(
-                            "Request body must be JSON",
-                            state="Failed"
-                        )
-                    ), 400
-                )
 
         try:
             data = AuthorValidator.model_validate(payload)
@@ -61,6 +40,15 @@ def validate_author_payload():
 
         except ValidationError as error:
             errors = error.errors(include_context=False)
+
+            if any(err["type"] == "model_type" for err in errors):
+                         return None, (
+                            jsonify(
+                                response_builder(
+                                    "Request body must be JSON"
+                                )
+                            ), 400
+                         )
 
             required_fields = {
                 err["loc"][0]
@@ -104,18 +92,6 @@ def validate_author_payload():
                     )
                 ), 400
             )
-#     try:
-#         data = AuthorValidator.model_validate(request.get_json(silent=True))
-#         return data, None
-#
-#     except ValidationError as error:
-#         details = [ {"fields": err["loc"][0], "message": err["msg"]} for err in error.errors(include_context=False)]
-#
-#         return None, (
-#             jsonify(
-#                 response_builder("The request contains invalid data", state="Failed", details=details)
-#             ), 400
-#             )
 
 def validate_author_exists(author_id):
     author = db.session.get(Author, author_id)

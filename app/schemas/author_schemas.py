@@ -2,11 +2,14 @@ from pydantic import BaseModel, ConfigDict, field_validator
 
 class AuthorResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
+
     author_id: int
     first_name: str
     second_name: str
 
 class AuthorValidator(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     first_name: str
     second_name: str
 

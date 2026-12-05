@@ -7,6 +7,8 @@ class AdviceResponse(BaseModel):
     advice: str
 
 class AdviceValidator(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     author_id: int
     advice: str
 

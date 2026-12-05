@@ -21,29 +21,8 @@ def advice_dict_builder(advice_id, advice, author):
     }
 
 def validate_advice_payload():
-    # Check what data am I receiving, is it json? If not error
-    if not request.is_json:
-        return None, (
-            jsonify(
-                response_builder(
-                    "Request body must be JSON",
-                    state="Failed"
-                )
-            ), 400
-        )
 
     payload = request.get_json(silent=True)
-
-    # Okay get the data, now conform if it is dict
-    if not isinstance(payload, dict):
-            return None, (
-                jsonify(
-                    response_builder(
-                        "Request body must be JSON",
-                        state="Failed"
-                    )
-                ), 400
-            )
 
     try:
         data = AdviceValidator.model_validate(payload)
@@ -51,6 +30,15 @@ def validate_advice_payload():
 
     except ValidationError as error:
         errors = error.errors(include_context=False)
+
+        if any(err["type"] == "model_type" for err in errors):
+                     return None, (
+                        jsonify(
+                            response_builder(
+                                "Request body must be JSON"
+                            )
+                        ), 400
+                     )
 
         required_fields = {
             err["loc"][0]
