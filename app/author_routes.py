@@ -42,13 +42,13 @@ def validate_author_payload():
             errors = error.errors(include_context=False)
 
             if any(err["type"] == "model_type" for err in errors):
-                         return None, (
-                            jsonify(
-                                response_builder(
-                                    "Request body must be JSON"
-                                )
-                            ), 400
-                         )
+                return None, (
+                    jsonify(
+                        response_builder(
+                            "Request body must be JSON"
+                        )
+                    ), 400
+                )
 
             required_fields = {
                 err["loc"][0]
