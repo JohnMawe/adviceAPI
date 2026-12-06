@@ -248,20 +248,19 @@ def advice(advice_id):
     if exist_error:
         return exist_error
 
-    try:
-        valid_advice = AdviceResponse.model_validate(advice)
-        advice_dict = advice_dict_builder(
-            valid_advice.advice_id, valid_advice.advice, advice.author
+    advice_dict = advice_dict_builder(
+        advice.advice_id,
+        advice.advice,
+        advice.author
+    )
+
+    return jsonify(
+        response_builder(
+            "Advice retrieved successfully",
+            state="Success",
+            data=advice_dict
         )
-        return jsonify(
-            response_builder(
-                "Advice retrieved successfully",
-                state="Success",
-                data=advice_dict
-            )
-        ), 200
-    except ValidationError as error:
-        return jsonify(response_builder(error.errors(), state="Failed")), 400
+    ), 200
 
 # Create new advice
 
@@ -363,9 +362,4 @@ def delete_advice(advice_id):
     db.session.delete(advice)
     db.session.commit()
 
-    return jsonify(
-        response_builder(
-            "Advice deleted successfully",
-             state="Success"
-        )
-    ), 200
+    return "", 204

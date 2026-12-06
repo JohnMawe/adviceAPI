@@ -278,18 +278,21 @@ def author(author_id):
     author, exist_error = validate_author_exists(author_id)
     if exist_error:
         return exist_error
-    try:
-        valid_author = AuthorResponse.model_validate(author)
-        author_dict = valid_author.model_dump()
-        author_dict["advice_count"] = advice_count(author, author_id)
-        return jsonify(response_builder(
-                "Author retrieved successfully",
-                state="Success",
-                data=author_dict
-            )
-        ), 200
-    except ValidationError as error:
-        return jsonify(response_builder(error.errors(), state="Failed")), 404
+
+    author_dict = author_dict_builder(
+        author.author_id,
+        author.first_name,
+        author.second_name,
+        advice_count(author, author_id)
+    )
+
+    return jsonify(
+        response_builder(
+            "Author retrieved successfully",
+            state="Success",
+            data=author_dict
+        )
+    ), 200
 
 # Create new author
 
@@ -371,9 +374,4 @@ def delete_author(author_id):
     db.session.delete(author)
     db.session.commit()
 
-    return jsonify(
-        response_builder(
-            "Author deleted successfully",
-            state="Success"
-        )
-    ), 200
+    return "", 204

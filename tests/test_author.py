@@ -304,10 +304,7 @@ def test_delete_author(client):
     response = create_new_author(client)
     author_id = response.get_json()["data"]["author_id"]
     response = client.delete(f"{author_url}/{author_id}")
-    assert response.status_code == 200
-    data = response.get_json()
-    assert data["success"] is True
-    assert data["message"] == "Author deleted successfully"
+    assert response.status_code == 204
 
     response = client.get(f"{author_url}/{author_id}")
     assert response.status_code == 404

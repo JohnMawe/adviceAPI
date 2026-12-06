@@ -281,10 +281,8 @@ def test_delete_advice(client):
     response = client.delete(
         f"{advice_url}/{advice_id}", json=delete_payload
     )
-    assert response.status_code == 200
-    data = response.get_json()
-    assert data["success"] is True
-    assert data["message"] == "Advice deleted successfully"
+    assert response.status_code == 204
+
     response = client.get("/advice/1")
     assert response.status_code == 404
 
