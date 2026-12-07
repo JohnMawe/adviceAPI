@@ -11,4 +11,5 @@ def response_builder(message, state="failed", data=None):
             "success": False,
             "error": message,
         }
-    return None
+
+    return "Error: check response_builder usage"
