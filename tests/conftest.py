@@ -2,7 +2,7 @@ import pytest
 from app import create_app
 from app.database import db
 from config import TestingConfig
-from app.models import Advice, Author
+from app.models import Advice, Author, Mood
 
 @pytest.fixture
 def client():

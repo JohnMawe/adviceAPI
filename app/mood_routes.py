@@ -65,7 +65,7 @@ def validate_mood_payload():
 
              elif field == "slug":
                  if err["type"] == "string_type":
-                     message = "Slug must be a string"
+                     message = "Slug name must be a string"
 
          return None, (
             jsonify(
@@ -178,6 +178,37 @@ def create_mood():
             data=mood_dict
         )
     ), 201
+
+# ================== Update existing mood ================================
+
+@mood_bp.route("/mood/<int:mood_id>", methods=["PUT"])
+def update_mood(mood_id):
+    mood, exist_error = validate_mood_exists(mood_id)
+    if exist_error:
+        return exist_error
+
+    data, error = validate_mood_payload()
+    if error:
+        return error
+
+    mood.mood = data.mood
+    mood.slug = data.slug
+
+    db.session.commit()
+
+    mood_dict = mood_dict_builder(
+        mood.mood_id,
+        mood.mood,
+        mood.slug
+    )
+
+    return jsonify(
+        response_builder(
+            "Mood updated successfully",
+            state="Success",
+            data=mood_dict
+        )
+    ), 200
 
 # ================== Delete mood ================================
 
